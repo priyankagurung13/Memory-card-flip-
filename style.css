@@ -1,0 +1,135 @@
+/* Design only: colours, fonts, size, spacing and card patterns. */
+* { box-sizing: border-box; }
+.board form { display: contents; }
+
+body {
+  margin: 0;
+  background: #d8cff7;
+  color: #2d2250;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 520px;
+  padding: 12px 14px 18px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  color: #6a35b8;
+  font-size: 58px;
+}
+
+.pill {
+  display: inline-block;
+  margin: 12px 0 10px;
+  padding: 6px 26px;
+  background: white;
+  border-radius: 40px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.word { color: #fb64ad; }
+
+.bar {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+select, button {
+  border-radius: 14px;
+  padding: 6px 12px;
+  background: white;
+  color: #2d2250;
+  font: sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.restart { background: #fdc371; }
+
+.score-row {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 6px;
+}
+.score-box {
+  padding: 4px 16px;
+  background: white;
+  border: 1px solid #000000;
+  border-radius: 14px;
+  font-size: 18px;
+  font-weight: bold;
+}
+.score-box.active {
+  background: #fff6c9;
+  opacity: 1;
+  transform: scale(1.08);
+}
+
+#message {
+  
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.card {
+  aspect-ratio: 3 / 4;
+  padding: 0;
+  border-radius: 14px;
+  box-shadow: 0 3px 0 rgba(45, 34, 80, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.card span {
+  width: 56%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: white;
+  color: #6a35b8;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.card.open, .card.matched {
+  background: white;
+  font-size: 52px;
+}
+.card.matched {
+  background: #e4ffe9;
+  border-color: #2fbf71;
+}
+
+/* Three card-back designs only. */
+.colour0 {
+  background-color: #3b9be8;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.4) 3px, transparent 4px);
+  background-size: 15px 15px;}
+.colour1 {
+  background-color: #f45fa6;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.4) 3px, transparent 4px);
+  background-size: 15px 15px;
+}
+.colour2 {
+  background-color: #ffa11f;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.4) 3px, transparent 4px);
+  background-size: 15px 15px;
+}

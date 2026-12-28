@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {{next_step}}
+  <title>Memory Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <h1>MEMORY<br>GAME</h1>
+    <div class="pill">
+      <span class="word">Find the Pairs</span>
+    </div>
+
+    <form class="bar" method="post" action="/new">
+      <label for="level"><b>Level</b></label>
+      <select id="level" name="level">{{levels}}</select>
+      <button class="restart" type="submit">Restart</button>
+    </form>
+
+    <div class="score-row">
+      <div class="score-box{{you_active}}">You {{you_score}}</div>
+      <div class="score-box{{ai_active}}">AI {{ai_score}}</div>
+    </div>
+
+    <p id="message">{{message}}</p>
+    <section class="board">{{board}}</section>
+  </main>
+</body>
+</html>
